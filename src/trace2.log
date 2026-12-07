@@ -1,0 +1,96 @@
+execve("./prog2", ["./prog2"], 0x7fffb67dd530 /* 27 vars */) = 0
+brk(NULL)                               = 0x5ceced9e0000
+mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7abe808b4000
+access("/etc/ld.so.preload", R_OK)      = -1 ENOENT (No such file or directory)
+openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3
+fstat(3, {st_mode=S_IFREG|0644, st_size=30448, ...}) = 0
+mmap(NULL, 30448, PROT_READ, MAP_PRIVATE, 3, 0) = 0x7abe808ac000
+close(3)                                = 0
+openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libc.so.6", O_RDONLY|O_CLOEXEC) = 3
+read(3, "\177ELF\2\1\1\3\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\220\243\2\0\0\0\0\0"..., 832) = 832
+pread64(3, "\6\0\0\0\4\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0"..., 784, 64) = 784
+fstat(3, {st_mode=S_IFREG|0755, st_size=2129424, ...}) = 0
+pread64(3, "\6\0\0\0\4\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0"..., 784, 64) = 784
+mmap(NULL, 2174352, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3, 0) = 0x7abe80600000
+mmap(0x7abe80628000, 1609728, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x28000) = 0x7abe80628000
+mmap(0x7abe807b1000, 323584, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x1b1000) = 0x7abe807b1000
+mmap(0x7abe80800000, 24576, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x1ff000) = 0x7abe80800000
+mmap(0x7abe80806000, 52624, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0x7abe80806000
+close(3)                                = 0
+mmap(NULL, 12288, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7abe808a9000
+arch_prctl(ARCH_SET_FS, 0x7abe808a9740) = 0
+set_tid_address(0x7abe808a9a10)         = 7618
+set_robust_list(0x7abe808a9a20, 24)     = 0
+rseq(0x7abe808aa060, 0x20, 0, 0x53053053) = 0
+mprotect(0x7abe80800000, 16384, PROT_READ) = 0
+mprotect(0x5cecb7d31000, 4096, PROT_READ) = 0
+mprotect(0x7abe808f4000, 8192, PROT_READ) = 0
+prlimit64(0, RLIMIT_STACK, NULL, {rlim_cur=8192*1024, rlim_max=RLIM64_INFINITY}) = 0
+munmap(0x7abe808ac000, 30448)           = 0
+getrandom("\x25\xb7\xe2\xbb\x5c\x76\xa2\x90", 8, GRND_NONBLOCK) = 8
+brk(NULL)                               = 0x5ceced9e0000
+brk(0x5ceceda01000)                     = 0x5ceceda01000
+openat(AT_FDCWD, "./libimpl1.so", O_RDONLY|O_CLOEXEC) = 3
+read(3, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 832) = 832
+fstat(3, {st_mode=S_IFREG|0777, st_size=15504, ...}) = 0
+getcwd("/mnt/c/Users/User/Study/OS/lab5/src", 128) = 36
+mmap(NULL, 16408, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3, 0) = 0x7abe808af000
+mmap(0x7abe808b0000, 4096, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x1000) = 0x7abe808b0000
+mmap(0x7abe808b1000, 4096, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x2000) = 0x7abe808b1000
+mmap(0x7abe808b2000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x2000) = 0x7abe808b2000
+close(3)                                = 0
+openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3
+fstat(3, {st_mode=S_IFREG|0644, st_size=30448, ...}) = 0
+mmap(NULL, 30448, PROT_READ, MAP_PRIVATE, 3, 0) = 0x7abe808a1000
+close(3)                                = 0
+openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libm.so.6", O_RDONLY|O_CLOEXEC) = 3
+read(3, "\177ELF\2\1\1\3\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 832) = 832
+fstat(3, {st_mode=S_IFREG|0644, st_size=952616, ...}) = 0
+mmap(NULL, 950296, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3, 0) = 0x7abe80517000
+mmap(0x7abe80527000, 520192, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x10000) = 0x7abe80527000
+mmap(0x7abe805a6000, 360448, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x8f000) = 0x7abe805a6000
+mmap(0x7abe805fe000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0xe7000) = 0x7abe805fe000
+close(3)                                = 0
+mprotect(0x7abe805fe000, 4096, PROT_READ) = 0
+mprotect(0x7abe808b2000, 4096, PROT_READ) = 0
+munmap(0x7abe808a1000, 30448)           = 0
+fstat(1, {st_mode=S_IFCHR|0620, st_rdev=makedev(0x88, 0), ...}) = 0
+write(1, "Implementation 1 loaded (./libim"..., 40) = 40
+fstat(0, {st_mode=S_IFREG|0777, st_size=63, ...}) = 0
+read(0, "2 1 10\r\n1 0 3.14159265 0.0001\r\n0"..., 512) = 63
+write(1, "4\n", 2)                      = 2
+write(1, "2.000405\n", 9)               = 9
+munmap(0x7abe808af000, 16408)           = 0
+munmap(0x7abe80517000, 950296)          = 0
+openat(AT_FDCWD, "./libimpl2.so", O_RDONLY|O_CLOEXEC) = 3
+read(3, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 832) = 832
+fstat(3, {st_mode=S_IFREG|0777, st_size=15688, ...}) = 0
+getcwd("/mnt/c/Users/User/Study/OS/lab5/src", 128) = 36
+mmap(NULL, 16424, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3, 0) = 0x7abe808af000
+mmap(0x7abe808b0000, 4096, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x1000) = 0x7abe808b0000
+mmap(0x7abe808b1000, 4096, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x2000) = 0x7abe808b1000
+mmap(0x7abe808b2000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x2000) = 0x7abe808b2000
+close(3)                                = 0
+openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3
+fstat(3, {st_mode=S_IFREG|0644, st_size=30448, ...}) = 0
+mmap(NULL, 30448, PROT_READ, MAP_PRIVATE, 3, 0) = 0x7abe808a1000
+close(3)                                = 0
+openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libm.so.6", O_RDONLY|O_CLOEXEC) = 3
+read(3, "\177ELF\2\1\1\3\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 832) = 832
+fstat(3, {st_mode=S_IFREG|0644, st_size=952616, ...}) = 0
+mmap(NULL, 950296, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3, 0) = 0x7abe80517000
+mmap(0x7abe80527000, 520192, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x10000) = 0x7abe80527000
+mmap(0x7abe805a6000, 360448, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x8f000) = 0x7abe805a6000
+mmap(0x7abe805fe000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0xe7000) = 0x7abe805fe000
+close(3)                                = 0
+mprotect(0x7abe805fe000, 4096, PROT_READ) = 0
+mprotect(0x7abe808b2000, 4096, PROT_READ) = 0
+munmap(0x7abe808a1000, 30448)           = 0
+write(1, "Implementation 2 loaded (./libim"..., 40) = 40
+write(1, "4\n", 2)                      = 2
+read(0, "", 512)                        = 0
+write(1, "2.000402\n", 9)               = 9
+munmap(0x7abe808af000, 16424)           = 0
+munmap(0x7abe80517000, 950296)          = 0
+exit_group(0)                           = ?
++++ exited with 0 +++
